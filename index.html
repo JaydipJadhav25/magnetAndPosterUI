@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Theme Selection | Client Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .theme-card:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 min-h-screen p-8">
+
+    <div class="max-w-5xl mx-auto">
+        <header class="text-center mb-16 pt-10">
+            <h1 class="text-4xl font-bold mb-4">Select Your Website Theme</h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Here are three design directions for your photo magnet business. Please review the live previews and select the one that best matches your brand vision.</p>
+        </header>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="theme-card bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-100">
+                <div class="p-8">
+                    <h2 class="text-2xl font-bold mb-3">Option 1: Warm & "Feely"</h2>
+                    <a href="themeNo2.html" target="_blank" class="block w-full text-center py-4 bg-stone-800 text-white rounded-xl font-bold hover:bg-black transition">
+                        View Live Preview ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="theme-card bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-100">
+             
+                <div class="p-8">
+                    <h2 class="text-2xl font-bold mb-3">Option 2: Modern Professional</h2>
+                    <a href="themeNo1.html" target="_blank" class="block w-full text-center py-4 bg-pink-600 text-white rounded-xl font-bold hover:bg-pink-700 transition">
+                        View Live Preview ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="theme-card bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 border border-gray-100">
+                <div class="p-8">
+                    <h2 class="text-2xl font-bold mb-3">Option 3: Clean Minimalist</h2>
+                    <a href="themeNo3.html" target="_blank" class="block w-full text-center py-4 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition">
+                        View Live Preview ↗
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="text-center mt-16 text-gray-500 text-sm">
+            <p>Click "View Live Preview" to open the design in a new tab.</p>
+        </footer>
+
+    </div>
+</body>
+</html>

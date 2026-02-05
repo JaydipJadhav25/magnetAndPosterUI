@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magnet Memories - Premium Photo Magnets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        /* CORE THEME (UNCHANGED) */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFCF8; /* Warm cream background */
+            color: #2D2A26; /* Softer black */
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .btn-primary {
+            background-color: #2D2A26;
+            color: #FFFCF8;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #4A4743;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -10px rgba(0,0,0,0.2);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+        }
+
+        /* NEW: "FEELY" FLOATING ANIMATION */
+        @keyframes float-warm {
+            0%, 100% { transform: translateY(0px) rotate(2deg); }
+            50% { transform: translateY(-12px) rotate(3deg); }
+        }
+        /* Applies the float and a warmer, softer shadow */
+        .hero-image-feel {
+            animation: float-warm 6s ease-in-out infinite;
+            box-shadow: 0 25px 40px -10px rgba(214, 199, 183, 0.5); /* Warmer stone shadow */
+        }
+        .hero-image-feel:hover {
+             animation-play-state: paused;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-[#FFFCF8]/80 backdrop-blur-md border-b border-stone-100">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3 font-serif text-xl font-bold tracking-tight">
+                 <i data-lucide="image" class="w-8 h-8 text-stone-700"></i>
+                 <span>Magnet Memories.</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+                <a href="#" class="text-black font-semibold">Home</a>
+                <a href="#shop" class="hover:text-black transition">Shop Styles</a>
+                <a href="#process" class="hover:text-black transition">How it Works</a>
+            </div>
+            <a href="order.html" class="btn-primary px-6 py-3 rounded-full text-sm font-medium flex items-center gap-2">
+                Create Yours <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative pt-36 pb-24 md:pt-48 md:pb-40 px-6 overflow-hidden">
+        <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[500px] h-[500px] bg-orange-100/40 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[300px] h-[300px] bg-stone-200/40 rounded-full blur-3xl -z-10"></div>
+        
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="text-center md:text-left relative z-10 order-2 md:order-1">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Hold onto your <br>
+                    <span class="italic text-stone-500/90">happiest moments.</span>
+                </h1>
+                <p class="text-lg text-stone-600 mb-10 max-w-md mx-auto md:mx-0 leading-relaxed">
+                    Turn your digital gallery into premium, physical photo magnets. A simple way to decorate your space with memories.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center gap-5 justify-center md:justify-start">
+                    <a href="#shop" class="btn-primary w-full sm:w-auto px-8 py-4 rounded-full font-medium text-base shadow-sm">
+                        Start Ordering
+                    </a>
+                    <div class="flex items-center gap-2 text-sm font-medium text-stone-500 bg-white/50 px-4 py-2 rounded-full">
+                        <i data-lucide="check-circle" class="w-4 h-4 text-stone-400"></i> No sign-up needed
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative flex justify-center md:justify-end order-1 md:order-2 mb-10 md:mb-0">
+                <div class="relative z-20 rounded-[2.5rem] overflow-hidden hero-image-feel transition-all duration-500 border-[8px] border-white max-w-[280px] sm:max-w-[380px]">
+                    <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=600&q=80" alt="Fridge with magnets" class="w-full h-auto object-cover">
+                    <div class="absolute inset-0 bg-orange-100/10 pointer-events-none mix-blend-overlay"></div>
+                </div>
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90%] h-[90%] bg-stone-200/50 rounded-full blur-2xl -z-10"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="py-24 bg-white/80 backdrop-blur-sm relative z-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-3">Choose Your Style</h2>
+                <p class="text-stone-500 font-medium">Printed on premium magnetic sheets with a protective finish.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <a href="#" class="group block card-hover p-3 rounded-[2.5rem] bg-white shadow-sm border border-stone-50">
+                    <div class="bg-stone-100/50 p-3 rounded-[2rem] mb-5 relative">
+                        <div class="aspect-square rounded-[1.8rem] overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=400&q=75" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="absolute bottom-6 right-6 bg-white/95 backdrop-blur px-4 py-1.5 rounded-full text-sm font-bold shadow-sm">
+                            ₹499
+                        </div>
+                    </div>
+                    <div class="px-3 pb-3">
+                        <h3 class="text-xl font-bold mb-1">Classic Squares</h3>
+                        <p class="text-stone-500 text-sm mb-4">Set of 9 • 2.5" x 2.5"</p>
+                        <span class="text-sm font-bold underline underline-offset-4 decoration-stone-300 group-hover:decoration-black transition">Select Style</span>
+                    </div>
+                </a>
+                
+                <a href="#" class="group block card-hover p-3 rounded-[2.5rem] bg-white shadow-sm border border-stone-50">
+                    <div class="bg-stone-100/50 p-3 rounded-[2rem] mb-5 relative">
+                        <div class="aspect-square rounded-[1.8rem] overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?auto=format&fit=crop&w=400&q=75" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="absolute bottom-6 right-6 bg-white/95 backdrop-blur px-4 py-1.5 rounded-full text-sm font-bold shadow-sm">
+                            ₹699
+                        </div>
+                    </div>
+                    <div class="px-3 pb-3">
+                        <h3 class="text-xl font-bold mb-1">Retro Polaroids</h3>
+                        <p class="text-stone-500 text-sm mb-4">Set of 12 • White border</p>
+                        <span class="text-sm font-bold underline underline-offset-4 decoration-stone-300 group-hover:decoration-black transition">Select Style</span>
+                    </div>
+                </a>
+
+                <a href="#" class="group block card-hover p-3 rounded-[2.5rem] bg-white shadow-sm border border-stone-50">
+                    <div class="bg-stone-100/50 p-3 rounded-[2rem] mb-5 relative">
+                        <div class="aspect-square rounded-[1.8rem] overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1623945191572-c0f5f661081a?auto=format&fit=crop&w=400&q=75" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="absolute bottom-6 right-6 bg-white/95 backdrop-blur px-4 py-1.5 rounded-full text-sm font-bold shadow-sm">
+                            ₹599
+                        </div>
+                    </div>
+                    <div class="px-3 pb-3">
+                        <h3 class="text-xl font-bold mb-1">Mini Grids</h3>
+                        <p class="text-stone-500 text-sm mb-4">Set of 15 • 2" x 2"</p>
+                        <span class="text-sm font-bold underline underline-offset-4 decoration-stone-300 group-hover:decoration-black transition">Select Style</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-24 relative z-10">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-3">Simple as 1, 2, 3</h2>
+                <p class="text-stone-500 font-medium">The easiest way to print your photos.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12 px-8 relative">
+                <div class="hidden md:block absolute top-16 left-1/4 right-1/4 h-0.5 bg-stone-200/60 -z-10"></div>
+
+                <div class="text-center relative bg-[#FFFCF8] pt-8 rounded-3xl">
+                    <div class="w-16 h-16 mx-auto bg-stone-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm relative z-10">
+                        <i data-lucide="mouse-pointer-click" class="w-7 h-7 text-stone-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">1. Select Style</h3>
+                    <p class="text-stone-600 leading-relaxed">Choose the magnet shape and pack size that fits your space.</p>
+                </div>
+                <div class="text-center relative bg-[#FFFCF8] pt-8 rounded-3xl">
+                    <div class="w-16 h-16 mx-auto bg-stone-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm relative z-10">
+                        <i data-lucide="upload-cloud" class="w-7 h-7 text-stone-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">2. Upload Photos</h3>
+                    <p class="text-stone-600 leading-relaxed">Pick your favorite photos directly from your phone gallery.</p>
+                </div>
+                <div class="text-center relative bg-[#FFFCF8] pt-8 rounded-3xl">
+                    <div class="w-16 h-16 mx-auto bg-stone-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm relative z-10">
+                        <i data-lucide="gift" class="w-7 h-7 text-stone-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">3. Receive & Enjoy</h3>
+                    <p class="text-stone-600 leading-relaxed">We print and ship them to your doorstep in a few days.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#2D2A26] text-stone-300 py-16">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="font-serif text-3xl font-bold text-white mb-6 flex items-center justify-center gap-3">
+                <i data-lucide="image" class="w-8 h-8 text-stone-400"></i> Magnet Memories.
+            </div>
+            <p class="mb-10 font-medium text-lg">Turning digital moments into tangible keepsakes.</p>
+            <div class="flex justify-center gap-8 text-sm font-bold mb-10">
+                <a href="#" class="hover:text-white transition">Contact</a>
+                <a href="#" class="hover:text-white transition">Bulk Orders</a>
+                <a href="#" class="hover:text-white transition">Terms</a>
+                <a href="#" class="hover:text-white transition">Privacy</a>
+            </div>
+            <p class="text-xs text-stone-500/60 tracking-wider uppercase">© 2024 Magnet Memories. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
